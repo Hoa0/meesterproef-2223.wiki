@@ -45,6 +45,8 @@ feedback design review: onderscheid tussen gesprekken (conversation model en de 
 
 **Met Fuse.js geëxperimenteerd**
 
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk3/searchSuggestie.png" width="600">
+
 ```JavaScript
 const chatMessages = document.getElementById("chatMessages");
 const chatBody = document.querySelector(".chat-body");
