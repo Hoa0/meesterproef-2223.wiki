@@ -8,6 +8,10 @@ Voorafgaand aan deze ontmoeting hebben we gezamenlijk een vragenlijst opgesteld 
 Daarna hebben we de debriefing opgesteld, waarin we de opdracht hebben beschreven, inclusief het doel, de probleemstelling, de mogelijke oplossingen en de gemaakte afspraken met de opdrachtgever. Vervolgens ben ik aan de slag gegaan met het onderzoeken van de Oba API en een concept in HTML,CSS en JS realiseren.
 
 - [Oba API onderzoek](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/API-Oba)
+
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk1/prototype-wk1.png" width="600">
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk1/prototype-wk1a.png" width="600">
+
 - [Prototype week 1 - HTML/CSS en JS](https://github.com/AllyssaA/laagdrempelig-zoeken)
 
 **Feedback**
