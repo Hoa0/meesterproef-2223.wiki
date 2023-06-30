@@ -6,6 +6,11 @@ Samen met Whitney hebben we ons gericht op het ontwerp en onderzoek naar GSAP en
 
 Halverwege de tweede week heeft Roshnie het besluit genomen om uit het team te stappen. Dinsdag daarop hebben we een coachingsgesprek gehad met Joost waarin we het over het team hebben gehad. Het team is opgesplitst en ik ga nu verder met Allyssa. Samen zijn we een nieuwe repository gestart.
 
+**Prototype week 2**
+
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk2/prototype-wk2.png" width="600">
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk2/prototype-wk2a.png" width="600">
+
 # Onderzoek nieuwe tools
 
 ## GSAP
@@ -86,5 +91,9 @@ new rive.Rive({
     autoplay: true
 });
 ```
+
+**Rive animation omgeving**
+
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk2/riveTest.png" width="600">
 
 
