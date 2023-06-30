@@ -2,7 +2,7 @@
 
 Maandag hebben we de debriefing aangepast, omdat het team is gesplitst. Hierdoor hebben wij in korte tijd een hele nieuwe planning gemaakt. En op die dag ook nog een prototype in HTML,CSS en JS gerealiseerd, zodat we alsnog onze prototype van week 2 kunnen laten zien voor de dinsdag.
 
-**Feedback van Mark op ons prototype dinsdag:**
+**Feedback van Mark op ons prototype dinsdag van week 2 nog:**
 
 - Meest voorkomende vragen bij oba:
 - Belastingdagen voor belastingvragen
@@ -37,6 +37,11 @@ Ik was bezig met een suggestion list dat wordt weergeven wanneer de gebruiker, b
 
 design review van Sanne: https://mavo.io/demos/svgpath/ en https://www.sarasoueidan.com/blog/svg-coordinate-systems/ artikel over svg, hoe de het opgebouwd is en coördinaties.
 feedback design review: onderscheid tussen gesprekken (conversation model en de gebruiker). Oba medewerker moet niet het hoofddoel zijn, want het kan dat bijvoorbeeld ouderen niet precies gelijk weten wat ze bij een conversation model moeten doen. Waardoor de geneigd zijn om gelijk naar de oba medewerker te gaan. In plaats van de omgeving te verkennen. Andere feedback,  ook een optie om bijvoorbeeld dat de oba svg meer op de achtergrond meekijkt. Letten op de lettertype groottes (veilige omgeving)
+
+**Prototype week 3**
+
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk3/prototype-wk3.png" width="600">
+<img src="https://github.com/Hoa0/meesterproef-2223/blob/main/docs/img/wk3/prototype-wk3a.png" width="600">
 
 **Met Fuse.js geëxperimenteerd**
 
