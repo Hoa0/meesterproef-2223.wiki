@@ -33,4 +33,4 @@ Elke week hebben we tests uitgevoerd in samenwerking met de opdrachtgever, waarb
 
 **Doelgroep testen**
 
-Als feedback van de docenten hebben we gekregen om juist niet binnen je familie te testen omdat het bias zou zijn. In de laatste week van de herkansing hebben we de test uitgevoerd bij de Oba. 
+Als feedback van de docenten hebben we gekregen om juist niet binnen je familie te testen omdat het bias zou zijn. In de laatste week van de herkansing hebben we de test uitgevoerd bij de Oba. [Verslag gebruikerstest](https://github.com/Hoa0/Laagdrempelig-zoeken/wiki/User-test)
